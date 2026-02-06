@@ -1,0 +1,33 @@
+name: mystical_valentine
+description: A mystical Valentine's Day fortune and proposal app
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  sensors_plus: ^4.0.0
+  audioplayers: ^5.0.1
+  shared_preferences: ^2.2.3
+  google_fonts: ^6.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  # For sound assets (create these files or remove this section)
+  assets:
+    - lib/assets/sounds/
+
+  # Optional fonts (simpler: use default fonts)
+  # fonts:
+  #   - family: Cursive
+  #     fonts:
+  #       - asset: fonts/DancingScript-Regular.ttf
